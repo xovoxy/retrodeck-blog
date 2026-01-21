@@ -1,0 +1,84 @@
+[
+  {
+    "id": "tape-1",
+    "title": "复古科技编年史",
+    "color": "#f59e0b",
+    "description": "模拟时代的怀旧情怀。",
+    "cover": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=500",
+    "posts": [
+      {
+        "id": "a1",
+        "slug": "analog-signal-revival",
+        "file": "tape-1/a1-analog-signal-revival.md",
+        "title": "模拟信号的复兴",
+        "author": "CyberJunkie",
+        "duration": "4 分钟",
+        "date": "2024-01-15"
+      },
+      {
+        "id": "a2",
+        "slug": "tape-futurism",
+        "file": "tape-1/a2-tape-futurism.md",
+        "title": "磁带未来主义",
+        "author": "RetroGrade",
+        "duration": "3 分钟",
+        "date": "2024-01-20"
+      }
+    ]
+  },
+  {
+    "id": "tape-2",
+    "title": "开发日志：前端",
+    "color": "#06b6d4",
+    "description": "深入探讨 React 和现代 Web 开发。",
+    "cover": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&q=80&w=500",
+    "posts": [
+      {
+        "id": "b1",
+        "slug": "react-server-components",
+        "file": "tape-2/b1-react-server-components.md",
+        "title": "React 服务端组件",
+        "author": "DevStream",
+        "duration": "8 分钟",
+        "date": "2024-02-10"
+      },
+      {
+        "id": "b2",
+        "slug": "tailwind-vs-css-in-js",
+        "file": "tape-2/b2-tailwind-vs-css-in-js.md",
+        "title": "Tailwind 与 CSS-in-JS",
+        "author": "StyleMaster",
+        "duration": "5 分钟",
+        "date": "2024-02-18"
+      }
+    ]
+  },
+  {
+    "id": "tape-3",
+    "title": "午夜小说",
+    "color": "#d946ef",
+    "description": "适合深夜阅读的赛博朋克短篇故事。",
+    "cover": "https://images.unsplash.com/photo-1515630278258-407f66498911?auto=format&fit=crop&q=80&w=500",
+    "posts": [
+      {
+        "id": "c1",
+        "slug": "neon-city-night",
+        "file": "tape-3/c1-neon-city-night.md",
+        "title": "霓虹城市之夜",
+        "author": "NightWalker",
+        "duration": "3 分钟",
+        "date": "2024-03-05"
+      },
+      {
+        "id": "c2",
+        "slug": "digital-ghost",
+        "file": "tape-3/c2-digital-ghost.md",
+        "title": "数字幽灵",
+        "author": "SystemErr",
+        "duration": "6 分钟",
+        "date": "2024-03-12"
+      }
+    ]
+  }
+]
+
