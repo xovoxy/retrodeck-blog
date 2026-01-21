@@ -5,6 +5,7 @@ export interface Article {
   duration: string; // Reading time
   date?: string; // Publication date (ISO format: YYYY-MM-DD)
   content: string; // Markdown content
+  cover?: string; // Article cover image URL
 }
 
 export interface Tape {

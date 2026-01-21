@@ -9,6 +9,7 @@ interface TapePostConfig {
   author: string;
   duration: string;
   date?: string;
+  cover?: string;
 }
 
 interface TapeConfig {
@@ -42,6 +43,7 @@ export function loadInitialTapesFromContent(): Tape[] {
         duration: post.duration,
         date: post.date,
         content,
+        cover: post.cover,
       };
     });
 
